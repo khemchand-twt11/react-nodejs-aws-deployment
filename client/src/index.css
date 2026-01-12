@@ -1,0 +1,29 @@
+.input {
+  width: 200px;
+  padding: 12px 24px;
+}
+
+.middle-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.button {
+  width: 250px;
+  padding: 6px 12px;
+  border: none;
+  background-color: cornflowerblue;
+  cursor: pointer;
+  margin: 10px;
+  border-radius: 4px;
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+
+.text {
+  font-size: 22px;
+  color: gray;
+}
